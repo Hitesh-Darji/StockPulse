@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#0f766e"/>
+  <path d="M10 44 L32 28 L54 44 V52 H10 Z" fill="#5eead4" opacity="0.9"/>
+  <path d="M18 44 V36 L26 30 V44" stroke="#ecfdf5" stroke-width="2" fill="none"/>
+  <path d="M38 44 V30 L46 36 V44" stroke="#ecfdf5" stroke-width="2" fill="none"/>
+  <rect x="27" y="38" width="10" height="14" fill="#134e4a"/>
+  <rect x="14" y="18" width="36" height="6" rx="2" fill="#fbbf24"/>
+  <circle cx="48" cy="20" r="6" fill="#d97706"/>
+  <text x="32" y="60" text-anchor="middle" fill="#ecfdf5" font-family="Arial,sans-serif" font-size="8" font-weight="bold">OMS</text>
+</svg>
